@@ -1,0 +1,63 @@
+# Sistema de Recomendação de Filmes 🎬
+
+
+# Solicita a idade do usuário
+idade = int(input("Digite sua idade: "))
+
+
+# Exibe um menu de opções para o usuário escolher o gênero do filme
+print("\nEscolha um gênero de filme:")
+print("1 - Ação")
+print("2 - Comédia")
+print("3 - Terror")
+print("4 - Drama")
+
+
+# Solicita a escolha do usuário
+opcao = int(input("Digite o número correspondente ao gênero desejado: "))
+if opcao < 1 or opcao > 4:
+    print("Opção inválida. Tente novamente.")
+    exit()  # Encerra o programa caso a opção seja inválida
+
+
+# Verifica a faixa etária e recomenda um filme com base no gênero escolhido
+if opcao == 1:
+    if idade < 12:
+        print('Recomendação: "Os Incríveis" (Ação - Classificação: Livre)')
+    elif idade < 18:
+        print('Recomendação: "Homem-Aranha: De Volta ao Lar" (Ação - Classificação: 12 anos)')
+    else:
+        print('Recomendação: "John Wick" (Ação - Classificação: 18 anos)')
+
+
+elif opcao == 2:
+    if idade < 12:
+        print('Recomendação: "Toy Story" (Comédia - Classificação: Livre)')
+    elif idade < 18:
+        print('Recomendação: "Escola de Rock" (Comédia - Classificação: 12 anos)')
+    else:
+        print('Recomendação: "Se Beber, Não Case" (Comédia - Classificação: 18 anos)')
+
+
+elif opcao == 3:
+    if idade < 12:
+        print('Recomendação: "Coraline e o Mundo Secreto" (Terror - Classificação: 10 anos)')
+    elif idade < 18:
+        print('Recomendação: "A Bruxa de Blair" (Terror - Classificação: 14 anos)')
+    else:
+        print('Recomendação: "Invocação do Mal" (Terror - Classificação: 18 anos)')
+
+
+elif opcao == 4:
+    if idade < 12:
+        print('Recomendação: "Divertida Mente" (Drama - Classificação: Livre)')
+    elif idade < 18:
+        print('Recomendação: "Extraordinário" (Drama - Classificação: 10 anos)')
+    else:
+        print('Recomendação: "Clube da Luta" (Drama - Classificação: 18 anos)')
+
+
+
+
+
+
